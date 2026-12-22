@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Stefan-Mihai MOGA
+/* Copyright (C) 2026-2027 Stefan-Mihai MOGA
 This file is part of TurboPy application developed by Stefan-Mihai MOGA.
 TurboPy is an Integrated Development Environment for Python!
 
